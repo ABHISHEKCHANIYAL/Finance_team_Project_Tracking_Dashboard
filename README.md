@@ -3,7 +3,7 @@
 
 An interactive business intelligence dashboard built to track tasks, milestones, project status, employee workload, and rework hours, with dynamic filters across employee, task, milestone, week, and year.
 
-📄View Dashboard PDF(DashBoard Financial.pdf)
+📄View Dashboard PDF(DashBoard_Financial.pdf)
 
 ## Tools & Skills Used
 - **BI & Visualization:** Power BI, Interactive Dashboards, KPI & Filter Design
